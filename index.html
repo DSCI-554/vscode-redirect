@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>Redirecting...</title></head>
+<body>
+<script>
+  const path = new URLSearchParams(window.location.search).get('path');
+  if (path) window.location = 'vscode://file/' + path;
+</script>
+<p>Redirecting to VS Code...</p>
+</body>
+</html>
+```
+- Commit the file
+
+**3. Enable GitHub Pages**
+- Go to repo **Settings** → **Pages** (left sidebar)
+- Under Source select **Deploy from a branch**
+- Branch: **main**, folder: **/ (root)**
+- Click Save
+
+**4. Wait 1-2 minutes** then your page will be live at:
+```
+https://yourusername.github.io/vscode-redirect/
